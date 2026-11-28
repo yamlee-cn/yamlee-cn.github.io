@@ -21,7 +21,6 @@
     { key: "archives", label: "归档", href: "archives.html" },
     { key: "tags", label: "标签", href: "tags.html" },
     { key: "search", label: "搜索", href: "search.html" },
-    { key: "about", label: "关于", href: "about.html" },
     { key: "faq", label: "FAQ", href: "faq.html" }
   ];
 
@@ -365,14 +364,6 @@
       });
   }
 
-  function initAboutPage() {
-    initMarkdownPage(
-      "about-content",
-      "content/about.md",
-      '<p>欢迎来到我的个人主页。你可以直接编辑 <code>content/about.md</code> 来完善这里的自我介绍。</p>'
-    );
-  }
-
   function initFaqPage() {
     initMarkdownPage(
       "faq-content",
@@ -497,7 +488,6 @@
     else if (page === "archives") initArchivesPage();
     else if (page === "tags") initTagsPage();
     else if (page === "search") initSearchPage();
-    else if (page === "about") initAboutPage();
     else if (page === "faq") initFaqPage();
     else if (page === "post") initPostPage();
   });

@@ -17,11 +17,6 @@ window.SITE_CONFIG = {
       name: "FAQ",
       url: "faq.html",
       icon: "help"
-    },
-    {
-      name: "关于我",
-      url: "about.html",
-      icon: "user"
     }
   ]
 };
